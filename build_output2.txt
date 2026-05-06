@@ -1,0 +1,9 @@
+C:\Users\hp\source\repos\CollegeManagementSystem\Controllers\ModulesController.cs(19,26): error CS1061: 'ApiResponse<Module>' does not contain a definition for 'Sucess' and no accessible extension method 'Sucess' accepting a first argument of type 'ApiResponse<Module>' could be found (are you missing a using directive or an assembly reference?) [C:\Users\hp\source\repos\CollegeManagementSystem\CollegeManagementSystem.csproj]
+
+Build FAILED.
+    11 Warning(s)
+    1 Error(s)
+
+Time Elapsed 00:00:02.09
+
+Workload updates are available. Run `dotnet workload list` for more information.
